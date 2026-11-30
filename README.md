@@ -62,11 +62,11 @@ newer setup the same way. To remove it, open Windows **Settings > Apps**, find R
 
 ## Verify your download
 
-**Download:** `rig-leds-setup-1.1.5.exe`
+**Download:** `rig-leds-setup-1.1.6.exe`
 
 **SHA-256 Checksum:**
 
-`C0913A6ED328A510A51662C85F8A49FE1287485940C9BE707E214F305CBF4F57`
+`3243C58EC64074D3B3D5D13348F77D0B85E9CABE17963A885B286D4FD4300B57`
 
 ## Privacy
 
